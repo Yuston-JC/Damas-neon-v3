@@ -1,0 +1,7 @@
+{
+  "name": "Damas Neon v3",
+  "description": "A high-performance, real-time multiplayer International/Brazilian Checkers game (8x8) featuring flying kings, mandatory majority captures, competitive ranking, and a sleek neon-green aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
